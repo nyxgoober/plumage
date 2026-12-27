@@ -1,3 +1,6 @@
+<!-- SPDX-FileCopyrightText: 2026 nyxgoober <nyxgoober@duck.com> -->
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+
 # Icon packs
 
 Unofficial icon packs for Sunbird. Not affiliated with Sunbird, Discord or the icon authors.

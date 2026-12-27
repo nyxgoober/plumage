@@ -1,0 +1,32 @@
+version = 1
+
+# This repository's own files; the converted icon assets below keep their upstream licenses.
+[[annotations]]
+path = ["LICENSE"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2007 Free Software Foundation, Inc. <https://fsf.org/>"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+[[annotations]]
+path = ["README.md", "iconpacks/README.md", "**/manifest.json"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 nyxgoober <nyxgoober@duck.com>"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+[[annotations]]
+path = ["iconpacks/lucide/**/*.png", "iconpacks/lucide/LICENSE"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Lucide Icons and Contributors"
+SPDX-License-Identifier = "ISC"
+
+[[annotations]]
+path = ["iconpacks/phosphor/**/*.png", "iconpacks/phosphor/*/LICENSE"]
+precedence = "override"
+SPDX-FileCopyrightText = "2023 Phosphor Icons"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["iconpacks/material-rounded/**/*.png", "iconpacks/material-rounded/LICENSE"]
+precedence = "override"
+SPDX-FileCopyrightText = "Google LLC"
+SPDX-License-Identifier = "Apache-2.0"
